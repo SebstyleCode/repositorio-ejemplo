@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configuration files
+.vscode/
+.idea/
+
+# Local data files (we will upload data directly to Azure)
+data/*.csv
